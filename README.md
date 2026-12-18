@@ -1,24 +1,28 @@
-# 💫 About Me:
-Hi there! I'm a B.Tech Computer Science (Cloud Computing) student at Lovely Professional University and i am passionate about learning new skills and exploring emerging technologies. I enjoy working on projects related to cloud computing, AI, and software development.<br><br>🔹 Interests: Cloud Technologies | AI  Learning | Web Development<br>🔹 Skills: Python, Java, Linux, Git, Docker, Kubernetes (and always learning more!)<br><br>🚀 Always eager to collaborate and grow—let’s build something amazing!
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=vineet1603"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=vineet1603&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F149533995%3Fu%3Dd033c284fd9722fd4992ff1fc7f886a81ced9020%26v%3D4&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=vineet1603&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F149533995%3Fu%3Dd033c284fd9722fd4992ff1fc7f886a81ced9020%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of Vineet Kumar's projects" />
+</picture></a>
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=vineet1603&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-legend?username=vineet1603&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
+</picture>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/vineetkumar_106) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/vineetkumar08) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:offi_avenger@outlook.com) 
+<a href="https://github.com/vineet1603">GitHub</a>
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=vineet1603&theme=radical&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=vineet1603&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=vineet1603&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=vineet1603&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-about?username=vineet1603&mode=dark&v=2026-11-11" width="100%" alt="About Vineet Kumar: Open-source maintainer" />
+</picture>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=vineet1603&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+### Up close
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=vineet1603&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<a href="https://github.com/vineet1603/zero-trust-api-monitoring"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=vineet1603&i=0&r=zero-trust-api-monitoring&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=vineet1603&i=0&r=zero-trust-api-monitoring&mode=dark&v=2026-11-11" width="49%" alt="zero-trust-api-monitoring: " /></picture></a> <a href="https://github.com/vineet1603/Ai-Job-Portal"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=vineet1603&i=1&r=Ai-Job-Portal&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=vineet1603&i=1&r=Ai-Job-Portal&mode=dark&v=2026-11-11" width="49%" alt="Ai-Job-Portal: " /></picture></a>
+<a href="https://github.com/vineet1603/Blog-Platform"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=vineet1603&i=2&r=Blog-Platform&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=vineet1603&i=2&r=Blog-Platform&mode=dark&v=2026-11-11" width="49%" alt="Blog-Platform: " /></picture></a> <a href="https://github.com/vineet1603/E-Blood-Donation"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=vineet1603&i=3&r=E-Blood-Donation&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=vineet1603&i=3&r=E-Blood-Donation&mode=dark&v=2026-11-11" width="49%" alt="E-Blood-Donation: " /></picture></a>
 
----
-[![](https://visitcount.itsvg.in/api?id=vineet1603&icon=0&color=0)](https://visitcount.itsvg.in)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=vineet1603&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-log?username=vineet1603&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<sub>Project Map · drawn from my public repositories · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=vineet1603">GitSkins</a></sub>
